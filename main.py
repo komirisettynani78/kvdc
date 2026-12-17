@@ -1,0 +1,18 @@
+n1=input("enter the first item name:")
+q1=int(input("enter the first item quantity:"))
+p1=int(input("enter the first item price:"))
+n2=input("enter the second item name:")
+q2=int(input("enter the second item quantity:"))
+p2=int(input("enter the second item price:"))
+n3=input("enter the third item name:")
+q3=int(input("enter the third item quantity:"))
+p3=int(input("enter the third irem price:"))
+Subtotal=(q1*p1)+(q2*p2)+(q3*p3)
+GST=Subtotal * 0.18
+Total=Subtotal + GST
+print (f"{n1}: RS {p1:.2f}")
+print (f"{n2}: RS {p2:.2f}")
+print (f"{n3}: RS {p3:.2f}")
+print (Subtotal)
+print (GST)
+print (Total)
